@@ -1,0 +1,34 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-neutral-50 dark:bg-neutral-950 text-neutral-900 dark:text-neutral-100 antialiased;
+  }
+
+  ::-webkit-scrollbar {
+    width: 4px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    border-radius: 999px;
+    @apply bg-neutral-300 dark:bg-neutral-700;
+  }
+
+  .dark .recharts-default-tooltip {
+    background-color: #262626 !important;
+    border-color: #404040 !important;
+    color: #e5e5e5 !important;
+  }
+
+  .dark .recharts-tooltip-item {
+    color: #d4d4d4 !important;
+  }
+
+  .dark .recharts-cartesian-grid line {
+    stroke: #333 !important;
+  }
+}

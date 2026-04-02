@@ -1,0 +1,12 @@
+{
+  "name": "citizen-crm-server",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "json-server --watch db.json --port 3001 --middlewares ./middleware.js",
+    "dev": "json-server --watch db.json --port 3001 --delay 300 --middlewares ./middleware.js"
+  },
+  "dependencies": {
+    "json-server": "^0.17.4"
+  }
+}
