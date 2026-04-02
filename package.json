@@ -1,0 +1,10 @@
+{
+  "name": "citizen-crm",
+  "private": true,
+  "scripts": {
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "@vercel/node": "^5.1.0"
+  }
+}
